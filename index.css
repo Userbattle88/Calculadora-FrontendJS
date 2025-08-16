@@ -1,0 +1,13 @@
+.titulo{
+    font-family: 'Courier New', Courier, monospace;
+    font-style: italic;
+    color: yellow;
+    text-align: center;
+    text-shadow: 200px;
+    font-size: 60px;
+
+}
+
+body{
+    background-color: aqua;
+}
